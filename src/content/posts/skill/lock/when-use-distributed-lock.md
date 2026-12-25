@@ -4,6 +4,7 @@ description: 우리 애플리케이션에 분산락을 도입해야 할 때가 �
 category: Skill/Lock
 tags: [ distributed-lock, 분산락, 낙관적 락, 비관적 락 ]
 date: 2026-12-25T16:11:00+09:00
+updated: 2026-12-25T17:18:18+09:00
 ---
 
 # 모놀리식 아키텍처에서도 분산락을 사용할까?
